@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="static/results.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Python variable 'prediction_value' is inserted here -->
+        <h2>The prediction value is: {{ prediction_value }}</h2>
+        <!-- If statements to display result -->
+        {% if prediction_value == '0' %}
+            <p>Result: Home win</p>
+        {% elif prediction_value == '1' %}
+            <p>Result: Draw</p>
+        {% elif prediction_value == '2' %}
+            <p>Result: Away win</p>
+        {% endif %}
+    </div>
+</body>
+</html>

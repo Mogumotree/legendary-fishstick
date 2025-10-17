@@ -1,0 +1,48 @@
+body {
+    background-color: #1a1a1a; /* Dark color background */
+    color: white; /* White text color */
+    font-family: Arial, sans-serif;
+}
+
+.title {
+    text-align: center;
+}
+
+.container {
+    width: 33.33%; /* Width of one third of the screen */
+    margin: 50px auto;
+    text-align: center;
+}
+
+.input-field {
+    width: calc(100% + 10px); /* Increased length by 10px */
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1); /* Transparent input field */
+    color: white;
+    box-sizing: border-box; /* Include padding in width calculation */
+    text-align: center;
+}
+
+#odds {
+    margin-top: 30px;
+    margin-bottom: 30px; /* Increased margin between the entry fields */
+}
+
+.calculate-button {
+    width: calc(100% - 50%); /* Decreased width by 10px */
+    padding: 7px 15px; /* Decreased padding */
+    border: none;
+    border-radius: 15px; /* Rounded button edges */
+    background-color: #3498db; /* Blue color button */
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.output {
+    margin-top: 20px;
+    text-align: center;
+}

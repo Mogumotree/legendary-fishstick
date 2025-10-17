@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soccer Match Prediction</title>
+    <link rel="stylesheet" href="static/soccer.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">Soccer Match Prediction</a>
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="/calculator" class="nav-link"> Risk Assesment Calculator</a></li>
+                <li class="nav-item"><a href="/fixtures" class="nav-link">Fixtures</a></li>
+                <li class="nav-item"><a href="/fifarankings" class="nav-link">Rankings</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Soccer Match Prediction</h1>
+        <form id="predictionForm" action="/" method="POST">
+        
+            </div>
+            <div class="form-group" action='/', method='post'>
+                <label for="home_team_rank">Home Team Rank:</label>
+                <input type="number" id="home_team_rank" name="home_team_rank" required>
+            </div>
+            <div class="form-group">
+                <label for="away_team_rank">Away Team Rank:</label>
+                <input type="number" id="away_team_rank" name="away_team_rank" required>
+            </div>
+            <div class="form-group">
+                <label for="home_team_rank_change">Home Team Rank Change:</label>
+                <input type="number" id="home_team_rank_change" name="home_team_rank_change" required>
+            </div>
+            <div class="form-group">
+                <label for="away_team_rank_change">Away Team Rank Change:</label>
+                <input type="number" id="away_team_rank_change" name="away_team_rank_change" required>
+            </div>
+            <div class="form-group">
+                <label for="tournament_friendly">Tournament Friendly:</label>
+                <select id="tournament_friendly" name="tournament_friendly" required>
+                    <option value=1>Yes</option>
+                    <option value=2>No</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="tournament_fifa_wc_qualification">Tournament FIFA World Cup Qualification:</label>
+                <select id="tournament_fifa_wc_qualification" name="tournament_fifa_wc_qualification" required>
+                    <option value=1>Yes</option>
+                    <option value=2>No</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="tournament_other">Tournament Other:</label>
+                <select id="tournament_other" name="tournament_other" required>
+                    <option value=1>Yes</option>
+                    <option value=2>No</option>
+                </select>
+            </div>
+            <button id="predictButton" type="submit">Predict</button>
+        </form>
+
+        
+
+    </div>
+
+    
+</body>
+</html>
